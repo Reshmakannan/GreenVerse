@@ -1,0 +1,142 @@
+.quote-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 40px;
+  background: #e8f5e9;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+}
+
+.quote-container h2 {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 30px;
+}
+
+.quote-form .form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea {
+  padding: 12px 15px;
+  font-size: 16px;
+  border: 1px solid #a5d6a7;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s border-color, 0.3s box-shadow;
+}
+
+.quote-form input:focus,
+.quote-form select:focus,
+.quote-form textarea:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+.quote-form select {
+  cursor: pointer;
+}
+
+.quote-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.quote-form .error {
+  color: #d32f2f;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.quote-form button {
+  width: 100%;
+  padding: 14px;
+  background: #4caf50;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s background;
+}
+
+.quote-form button:hover {
+  background: #388e3c;
+}
+
+.quote-form button:disabled {
+  background: #9e9e9e;
+  cursor: not-allowed;
+}
+
+.quote-form .success {
+  margin-top: 20px;
+  text-align: center;
+  color: #2e7d32;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+@media (max-width: 1024px) {
+  .quote-container {
+    max-width: 500px;
+    padding: 35px 25px;
+  }
+
+  .quote-form input,
+  .quote-form select,
+  .quote-form textarea {
+    font-size: 15px;
+    padding: 11px 14px;
+  }
+
+  .quote-form button {
+    font-size: 15px;
+    padding: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .quote-container {
+    max-width: 450px;
+    padding: 30px 20px;
+  }
+
+  .quote-form input,
+  .quote-form select,
+  .quote-form textarea {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  .quote-form button {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  .quote-container {
+    max-width: 100%;
+    margin: 30px 10px;
+    padding: 25px 15px;
+  }
+
+  .quote-form input,
+  .quote-form select,
+  .quote-form textarea {
+    font-size: 13px;
+    padding: 8px 10px;
+  }
+
+  .quote-form button {
+    font-size: 13px;
+    padding: 10px;
+  }
+}

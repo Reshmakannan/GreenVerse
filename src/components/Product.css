@@ -1,0 +1,254 @@
+.products-page {
+    padding: 70px 10%;
+    background: #f4faf6;
+}
+
+.products-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.products-header h1 {
+    font-size: 42px;
+    color: #0f3d2e;
+}
+
+.products-header h2 {
+    font-size: 24px;
+    color: #2e7d32;
+    margin-top: 5px;
+}
+
+.products-header p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.products-desc {
+    max-width: 700px;
+    margin: auto;
+    color: #555;
+    margin-top: 10px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+}
+
+.product-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    color: #0f3d2e;
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.product-buttons {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.details-btn {
+    background: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+
+}
+
+.enquire-btn {
+    background: white;
+    color: #2e7d32;
+    border: 2px solid #2e7d32;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+
+}
+
+.enquire-btn:hover {
+    background: #2e7d32;
+    color: white;
+}
+
+@media (max-width: 1024px) {
+
+    .products-page {
+        padding: 60px 6%;
+    }
+
+    .products-header h1 {
+        font-size: 36px;
+    }
+
+    .products-header h2 {
+        font-size: 22px;
+    }
+
+    .products-header p {
+        font-size: 17px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        justify-items: center;
+    }
+
+    .product-card {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .product-card img {
+        height: 210px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .products-page {
+        padding: 50px 5%;
+    }
+
+    .products-header {
+        margin-bottom: 40px;
+    }
+
+    .products-header h1 {
+        font-size: 32px;
+    }
+
+    .products-header h2 {
+        font-size: 20px;
+    }
+
+    .products-header p {
+        font-size: 16px;
+    }
+
+    .products-desc {
+        font-size: 15px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        justify-items: center;
+    }
+
+    .product-card {
+        padding: 18px;
+        width: 100%;
+        max-width: 220px;
+    }
+
+    .product-card img {
+        height: 160px;
+    }
+
+    .product-buttons {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .details-btn,
+    .enquire-btn {
+        width: 100%;
+        text-align: center;
+        font-size: 14px;
+        padding: 8px 0;
+    }
+
+}
+
+@media (max-width: 425px) {
+
+    .products-page {
+        padding: 40px 4%;
+    }
+
+    .products-header h1 {
+        font-size: 26px;
+    }
+
+    .products-header h2 {
+        font-size: 18px;
+    }
+
+    .products-header p {
+        font-size: 14px;
+    }
+
+    .products-desc {
+        font-size: 14px;
+        max-width: 100%;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        justify-items: center;
+    }
+
+    .product-card {
+        padding: 15px;
+        width: 100%;
+        max-width: 180px;
+    }
+
+    .product-card img {
+        height: 130px;
+    }
+
+    .product-card h3 {
+        font-size: 15px;
+    }
+
+    .product-card p {
+        font-size: 12px;
+    }
+
+    .product-buttons {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .details-btn,
+    .enquire-btn {
+        width: 100%;
+        font-size: 13px;
+        padding: 7px 0;
+    }
+
+}
